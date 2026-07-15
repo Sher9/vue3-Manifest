@@ -1,0 +1,116 @@
+:root {
+  --bg: #f4f7fb;
+  --panel: #ffffff;
+  --panel-2: #eef3fa;
+  --text: #16243a;
+  --text-dim: #5b6b82;
+  --border: #d7e0ec;
+  --accent: #1f4e9e;
+  --accent-soft: #e3edfb;
+  --accent-2: #0f9d8a;
+  --danger: #d64545;
+  --btn: #ffffff;
+  --btn-hover: #eef3fa;
+  --btn-active: #dbe6f5;
+  --op: #1f4e9e;
+  --op-text: #ffffff;
+  --shadow: 0 6px 24px rgba(20, 40, 70, 0.12);
+  --radius: 12px;
+}
+
+[data-theme='dark'] {
+  --bg: #0e1622;
+  --panel: #16202e;
+  --panel-2: #1d2a3a;
+  --text: #e8eef7;
+  --text-dim: #93a4bd;
+  --border: #2a3a50;
+  --accent: #4f8bdc;
+  --accent-soft: #1d2f47;
+  --accent-2: #2bc4ac;
+  --danger: #ef6b6b;
+  --btn: #1d2a3a;
+  --btn-hover: #24344a;
+  --btn-active: #2c3f59;
+  --op: #3f74c0;
+  --op-text: #ffffff;
+  --shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system,
+    sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.theme-auto {
+  /* 默认占位，主题由 JS 写入 data-theme */
+}
+
+#app {
+  width: 384px;
+  min-height: 540px;
+}
+
+body.options-body #app,
+body.panel-body #app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: var(--btn);
+  color: var(--text);
+  border-radius: 10px;
+  transition: background 0.12s ease, transform 0.06s ease;
+  user-select: none;
+}
+
+button:hover {
+  background: var(--btn-hover);
+}
+
+button:active {
+  background: var(--btn-active);
+  transform: translateY(1px);
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  color: var(--text);
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--accent);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 8px;
+}

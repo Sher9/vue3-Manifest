@@ -1,0 +1,7 @@
+node_modules/
+dist/
+scripts/smoke.mjs
+*.local
+.DS_Store
+.history
+.workbuddy

@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "金融高精度计算器",
+  "version": "1.0.0",
+  "description": "面向金融 / 银行 / 大数据场景的高精度计算器浏览器插件（基于 Vue3 + Vite + TypeScript）",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "金融高精度计算器",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "assets/background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["assets/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["storage", "contextMenus", "activeTab"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
